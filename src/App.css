@@ -1,0 +1,94 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+
+/* Backgrounds */
+.bg-day {
+  background: linear-gradient(to bottom, #87ceeb, #fdf6e3);
+}
+.bg-night {
+  background: linear-gradient(to bottom, #0f2027, #203a43, #2c5364);
+}
+.bg-rain {
+  background: linear-gradient(to bottom, #3a3d40, #181719);
+}
+.bg-clouds {
+  background: linear-gradient(to bottom, #d7d2cc, #304352);
+}
+
+/* Overlays */
+.rain-overlay {
+  position: absolute;
+  inset: 0;
+  background-image: url("https://i.ibb.co/Snyj9wL/rain.png");
+  opacity: 0.3;
+  animation: rainMove 0.5s linear infinite;
+}
+
+.clouds-overlay::before {
+  content: "☁️☁️☁️";
+  position: absolute;
+  top: 10%;
+  left: 10%;
+  font-size: 5rem;
+  animation: cloudMove 60s linear infinite;
+}
+
+.stars-overlay::before {
+  content: "✨✨✨";
+  position: absolute;
+  top: 20%;
+  left: 30%;
+  font-size: 2rem;
+  animation: starsBlink 2s ease-in-out infinite;
+}
+
+.sun-overlay::before {
+  content: "☀️";
+  position: absolute;
+  top: 5%;
+  right: 10%;
+  font-size: 4rem;
+  animation: sunPulse 6s ease-in-out infinite;
+}
+
